@@ -1,0 +1,281 @@
+
+/* footer */
+.footer {
+    /* height: 412px; */
+    background: linear-gradient(41.32deg, #FFDA65 22.85%, #FD9C67 87.27%);
+    border-top: 4px solid #E94C68B2;
+    box-shadow: 0px -24px 41px 0px #FB8F4040;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 40px 100px;
+}
+.footer .footer-main {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+.footer .border-br {
+    margin-top: 10px;
+    height: 2px;
+    width: 100%;
+    background-image: linear-gradient(90deg, #FFDA65 -0.73%, #FEB266 -0.72%, #FFDA65 101.17%);
+}
+.footer .footer-main .footer-contact {
+    width: 284px;
+    margin-bottom: 30px;
+}
+.footer .footer-main .footer-contact img {
+    height: 148px;
+}
+.footer .footer-main .footer-contact .footer-logo a {
+    display: flex;
+    height: 60px;
+    width: 100%;
+    align-items: center;
+    text-decoration: none;
+    justify-content: center;
+    border-radius: 10px;
+    margin-top: 44px;
+    box-shadow: 0px 6px 18px 0px #F2A69C;
+
+}
+.social-link {
+    width: 100%;
+    /* text-align: center; */
+    height: 71px;
+}
+
+.social-link .social-twitter {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 17px;
+}
+
+.social-link .social-twitter .icon {
+    width:52.5px;
+    height: 54px;
+    margin: 0px 12px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-link .social-twitter .icon.twitter {
+    background: #FDAF66;
+}
+.social-link .social-twitter .icon.twitter {
+    background: #FEB966;
+}
+
+
+.social-link .social-twitter .icon img {
+    width:20.5px;
+    height: 20px;
+}
+
+.social-link .faq {
+    font-family: 'Cairo Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.social-link .policy {
+    font-family: 'Cairo Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    height: 68px;
+    margin-bottom: 8px;
+}
+
+.social-link .policy .faq {
+    height: 38px;
+    align-content: center;
+}
+.social-link .founded-by {
+    font-family: 'Cairo Regular';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 8px;
+    height: 30px;
+}
+.social-link .send {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 50px; */
+}
+.social-link .send img {
+    margin-right: 40px;
+}
+.copy-right {
+    margin-top: 10px;
+    text-align: center;
+    color: #654657;
+    font-family: 'Cairo Regular';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    height: 30px;
+    align-content: center;
+}
+.footer-mobile {
+    display: none;
+}
+
+@media (width < 1368px) {
+
+  .grid-cols-3 {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+  .main-container .product-pannel {
+    width: calc(100% - 40px);
+  }
+  .main-container {
+    margin-top: 92px;
+  }
+}
+@media (width < 1024px) {
+  .main-container {
+    margin-top: 60px;
+  }
+  .main-container .product-pannel {
+    width: calc(100% - 40px);
+  }
+
+  .grid-cols-3 {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+  .search-content {
+    width: 100% !important  ;
+  }
+  .search-content input {
+    width: 100%;
+  }
+  .search-title {
+    display: none;
+  }
+}
+@media (width < 768px) {
+  .footer {
+    display: none;
+    width: calc(100% - 48px);
+    margin: 0 auto;
+  }
+  .footer-mobile {
+    display: block;
+    background: linear-gradient(41.32deg, #FFDA65 22.85%, #FD9C67 87.27%);
+    border-top: 4px solid #E94C68B2;
+    box-shadow: 0px -24px 41px 0px #FB8F4040;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 40px 20px;
+  }
+  .footer-mobile .footer-main .footer-logo {
+    text-align: center;
+  }
+  .footer-mobile .social-link {
+    height: auto;
+  }
+  .footer-mobile .footer-logo img {
+    width: 139px;
+    height:65px;
+  }
+  .footer-mobile .social-twitter {
+    margin-bottom: 7px;
+  }
+  .footer-mobile .footer-contact {
+    height: 30px;
+    margin-bottom: 7px;
+    font-family: 'Cairo Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+
+  }
+  .footer-mobile .faq {
+    height: 30px;
+    margin-bottom: 7px;
+    font-family: 'Cairo Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  .footer-mobile .terms-condition {
+    font-family: 'Cairo Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+    height: 30px;
+    margin-bottom: 7px;
+  }
+  .footer-mobile .founded-by {
+    height: 30px;
+    margin-bottom: 7px;
+    font-family: 'Cairo Regular';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  .footer-mobile .send {
+    height: 30px;
+    margin-bottom: 7px;
+  }
+  .footer-mobile .send {
+    height: 50px;
+    gap: 20px;
+  }
+  .footer-mobile .send img {
+    margin-right: 0px;
+    height: 50px;
+  }
+  .align-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer-mobile .footer-logo {
+    margin-bottom: 7px;
+  }
+  .footer-mobile .copy-right {
+    margin-top: 0;
+    color: #654657;
+    font-family: 'Cairo Regular';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+  }
+}
+
+.unauthorized {
+  width: 100%;
+  text-align: center;
+}

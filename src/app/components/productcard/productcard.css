@@ -1,0 +1,146 @@
+.product-item {
+  background: linear-gradient(153.46deg, #D55C86 5%, rgba(108, 52, 165, 0.84) 126.02%);
+    opacity: 1;
+    border-radius: 20px;
+    padding: 11px 14px 14px 19px;
+    border-radius: 20px;
+}
+.product-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url('/assets/images/card-bg.png');
+    opacity: 1;
+    border-radius: 20px;
+    z-index: 4;
+}
+.product-item .product-item-header {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.product-item .product-item-header .product-info {
+    background: #D25B86;
+    width: 16px;
+    height: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 20px;
+    color: #ffffff;
+    position: absolute;
+    top: 5px;
+    right: 9px;
+}
+.product-item .product-badge {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 4px;
+}
+.product-item .product-follow {
+    background: linear-gradient(90.63deg, rgba(189, 91, 249, 0.78) 9.11%, rgba(231, 38, 223, 0.78) 41.9%, rgba(255, 112, 189, 0.78) 70.8%, rgba(247, 149, 202, 0.78) 95.76%);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 65px;
+    height: 22px;
+    color: #ffffff;
+    border-radius: 12px;
+    /* padding-left: 10px; */
+    margin-right: 16px;
+
+}
+
+.product-item .product-follow .follow-num {
+    font-family: 'Cairo SemiBold';
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 147%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #ffffff;
+    margin-left: 4px;
+    margin-top: 2px;
+}
+.product-item .product-follow .follow-icon {
+    width: 16px;
+    height: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.product-item .product-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    position: relative;
+}
+.product-item .product-detail .detail {
+    font-family: 'Cairo Medium';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #ffffff;
+    width: 247px;
+    height: 42px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.product-item .product-detail .narrow-right {
+    height: 44px;
+    width: 44px;
+    background: #9A4492;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+    position: absolute;
+    right: 0;
+  border: none;
+    outline: none;
+}
+.narrow-right:focus {
+  outline: none;
+  border: none;
+}
+.narrow-right:active {
+  border: none;
+  outline: none;
+}
+.product-item .product-detail .narrow-right img {
+    width: 24px;
+    height: 24px;
+}
+
+.product-item .product-item-header .product-title-main {
+    font-family: 'Syne Bold';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+    max-width: 270px;
+    height: 48px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}

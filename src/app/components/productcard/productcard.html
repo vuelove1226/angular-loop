@@ -1,0 +1,26 @@
+<div class="product-item">
+  <div class="product-item-header">
+    <div class="product-title-main">{{ product.title }}</div>
+    <div class="product-info">i</div>
+  </div>
+  <div class="product-badge">
+    <div class="product-follow">
+      <div class="follow-icon">
+        <img src="assets/images/users-02.svg" alt="" />
+      </div>
+      <div class="follow-num">1,234</div>
+    </div>
+    <div class="product-follow">
+      <div class="follow-icon">
+        <img src="assets/images/FIZZ.svg" alt="" />
+      </div>
+      <div class="follow-num">1000</div>
+    </div>
+  </div>
+  <div class="product-detail">
+    <div class="detail">{{ product.description }}</div>
+    <button class="narrow-right" (click)="handleEdit()">
+      <img src="assets/images/arrow-narrow-right.svg" alt="Narrow Right" />
+    </button>
+  </div>
+</div>

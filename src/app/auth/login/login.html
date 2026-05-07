@@ -1,0 +1,77 @@
+<div class="auth-page">
+  <app-header></app-header>
+  <div class="auth-content">
+    <div class="auth-bg">
+      <div class="bg-vector">
+        <img class="company-logo" src="/assets/images/company-logo.png" alt="company-logo" />
+      </div>
+    </div>
+    <div class="auth-right-page">
+      <div class="container">
+        <div class="auth-title">
+          <h3>Welcome Back</h3>
+        </div>
+
+        <div class="description font-montserrat">
+          <p>Go ahead and log in. Get acces to your incredible account!</p>
+        </div>
+
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="auth-form login-form">
+          <div class="form-group" [ngClass]="{ error: submitted && f['username'].invalid }">
+            <div class="form-control">
+              <div class="input-bg">
+                <img src="/assets/images/icon-username.svg" alt="input-bg" />
+              </div>
+              <input type="text" formControlName="username" placeholder="Username" />
+            </div>
+            @if (submitted && f['username'].errors?.['required']) {
+              <div>Username is required</div>
+            }
+          </div>
+          <div class="form-group" [ngClass]="{ error: submitted && f['password'].invalid }">
+            <div class="form-control">
+              <div class="input-bg">
+                <img src="/assets/images/icon-password.svg" alt="input-bg" />
+              </div>
+              <input type="password" formControlName="password" placeholder="Password" />
+            </div>
+            @if (submitted && f['password'].errors?.['required']) {
+              <div>Password is required</div>
+            }
+          </div>
+          <div class="action">
+            <button [disabled]="loading" class="full-btn gradiant-btn shadow radius border-0">
+              Login
+            </button>
+          </div>
+        </form>
+        <div class="other-link">
+          <a routerLink="foget-password" class="sub-btn radius-12 border-0">
+            I forgot my password
+          </a>
+        </div>
+        <div class="social-action">
+          <div class="social-content">
+            <ul>
+              <li>
+                <a href="" class="rounded-full gradiant-btn">
+                  <img src="/assets/images/icon-gmail.png" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="" class="rounded-full gradiant-btn">
+                  <img src="/assets/images/icon-gitlab.png" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="" class="rounded-full gradiant-btn">
+                  <img src="/assets/images/icon-twitter.png" alt="" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

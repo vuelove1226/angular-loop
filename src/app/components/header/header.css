@@ -1,0 +1,306 @@
+.header {
+height: 140px;
+width: 100%;
+z-index: 40;
+}
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.header .header-nav {
+height: 140px;
+width: calc(100% - 240px);
+margin: 0 auto;
+display: flex;
+/* justify-content: space-between; */
+align-items: center;
+}
+.header .header-nav ul {
+height: 60px;
+margin: 0;
+
+list-style: none;
+display: flex;
+align-items: center;
+white-space: nowrap;
+}
+
+.header .header-nav ul.MenuItems {
+width: 100%;
+}
+
+.header ul li {
+height: 60px;
+list-style: none;
+float: left;
+display: flex;
+align-items: center;
+}
+
+
+.header ul li a {
+/* display: block; */
+align-content: center;
+height: 60px;
+width: 167px;
+text-decoration: none;
+text-align: center;
+font-family: 'Syne Medium';
+font-weight: 500;
+font-size: 16px;
+line-height: 140%;
+}
+
+.header ul li a.login-link {
+width: 107px;
+}
+
+.header .signup-link {
+font-family: 'Syne Bold';
+font-size: 16px;
+line-height: 140%;
+margin-left: 14px;
+}
+.header .sm-header-right {
+display: none;
+}
+.header .header-nav.home-page {
+height: 136px;
+}
+.header .header-menu {
+width: 100%;
+}
+.header .header-menu li {
+position: relative;
+}
+.header .menu-item {
+display: flex;
+align-items: center;
+position: relative;
+}
+.header a.menu-item.active::before {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 3px;
+background-image: linear-gradient(90deg, #875DE9 0%, #EB5DB9 100%);
+}
+.header .menu-item .menu-icon {
+width: 56px;
+height: 56px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.header .menu-item img.menu-item-icon  {
+width: 24px;
+height: 24px;
+}
+.header .menu-item .menu-title {
+height: 60px;
+align-content: center;
+
+font-family: 'Syne Bold';
+font-weight: 600;
+font-size: 14px;
+line-height: 32px;
+letter-spacing: 4%;
+}
+.header .logout-btn {
+display: flex;
+align-items: center;
+cursor: pointer;
+}
+.header .logout-btn .menu-title {
+color: #DAB397;
+font-family: 'Syne Bold';
+font-weight: 600;
+font-size: 16px;
+line-height: 40px;
+letter-spacing: 10%;
+text-align: center;
+}
+
+.Hamburger-Cross-Icons {
+display: none;
+}
+
+.NavbarItems {
+display: flex;
+/* justify-content: space-between; */
+align-items: center;
+width: 100%;
+}
+
+.header .header-menu ul.login-list {
+width: 100%;
+display: flex;
+justify-content: flex-end;
+}
+.header .logo {
+width: 18%;
+}
+.header .log-out {
+display: flex;
+justify-content: flex-end;
+width: 100%;
+}
+.signup-list {
+display: none !important;
+}
+nav.login-page .header-nav {
+width: 100%;
+}
+.NavbarItems.login-page  {
+  justify-content: space-between;
+}
+@media (max-width: 1368px) {
+.header .sm-header-right {
+  display: block;
+  width: 100%;
+}
+
+.header .header-nav.home-page {
+  height: 92px;
+}
+.header .sm-header-right a {
+font-family: 'Syne Bold';
+font-weight: 700;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+text-decoration: underline;
+text-decoration-style: solid;
+text-decoration-thickness: 0%;
+
+color: #654657;
+}
+.header .login-list {
+display: none !important;
+}
+.header .signup-list {
+display: block !important ;
+}
+.header .header-nav ul {
+height: auto;
+}
+.header .header-nav {
+padding: 0px;
+height: 136px;
+}
+.header {
+height: 24px;
+}
+.header ul {
+height: 24px;
+}
+.header ul li {
+height: 24px;
+}
+.header .header-right {
+display: none;
+}
+.header-right {
+display: none;
+}
+
+.header {
+height: 0px;
+}
+.header ul {
+height: 24px;
+}
+.header ul li {
+height: 24px;
+margin-top: -10px;
+}
+.header ul li a {
+height: 60px;
+width: auto;
+}
+.header .header-nav {
+height: 86px;
+width: 100%;
+}
+
+.header .header-nav a.logo{
+width: 50px;
+height: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+/* position: absolute;
+top: 17px;
+left: 24px;
+align-content: center; */
+}
+
+.header .header-nav a.logo img {
+width: 50px;
+height: auto;
+}
+.signup-link {
+/* position: absolute;
+top: 12px;
+right: 24px; */
+}
+/* Menu */
+.NavbarItems {
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  border-radius: 9px;
+  margin: 20px 19px 24px 20px;
+}
+.MenuItems {
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+background-color: white;
+width: 100%;
+position: absolute;
+align-items: stretch;
+top: 0;
+left: -110%;
+margin: 0;
+z-index: -1;
+transition: all 0.3s ease-in-out;
+}
+.MenuItems li {
+padding: 0.5rem 1rem;
+text-align: left;
+width: 170px !important;
+height: 60px !important;
+}
+.MenuItems li.log-out {
+/* display: flex; */
+justify-content: flex-start;
+}
+.MenuItems.active {
+left: 0%;
+height: auto;
+padding-left: 0px;
+}
+.nav-links {
+display: block;
+width: 100%;
+padding: 1.5rem 0;
+}
+.Hamburger-Cross-Icons {
+display: block;
+}
+.nav-button {
+padding: 1rem;
+display: block;
+text-align: center;
+width: 80%;
+margin: auto;
+}
+}

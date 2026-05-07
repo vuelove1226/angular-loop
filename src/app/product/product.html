@@ -1,0 +1,74 @@
+<div>
+  <app-header></app-header>
+  <div class="main-container">
+    <div class="product-pannel">
+      <div class="pannel-title">
+        <button class="add-btn" (click)="addProduct()">Add Product</button>
+      </div>
+      <div class="pannel-content">
+        <div class="product-search">
+          <div class="search-title">Select your Focus</div>
+          <div class="search-content">
+            <div class="search-icon">
+              <img src="assets/images/Icon-search.png" alt="search-icon" class="search-icon" />
+            </div>
+            <input
+              type="text"
+              class="search-control"
+              [formControl]="searchControl"
+              placeholder="Search products..."
+            />
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-y gap-x">
+          <div *ngFor="let product of products$ | async">
+            <div key="{product.id}" class="col-span-1 product-card">
+              <app-productcard [product]="product" (onEdit)="openEditModal($event)">
+              </app-productcard>
+            </div>
+          </div>
+        </div>
+        <div class="w-full">
+          <button
+            *ngIf="hasMore$ | async"
+            class="read-more-btn"
+            (click)="handleLoadMore()"
+            [disabled]="loading"
+          >
+            Load More
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <app-footer></app-footer>
+  @if (isModalOpen) {
+    <app-modal [modalTitle]="modalTitle" (onClose)="handleClose()">
+      <div class="container">
+        <form [formGroup]="productForm" (ngSubmit)="onSubmit()" class="form product-add-form">
+          <div class="form-group" [ngClass]="{ error: submitted && f['title'].invalid }">
+            <div class="form-control">
+              <input type="text" formControlName="title" placeholder="Title" />
+            </div>
+            @if (submitted && f['title'].errors?.['required']) {
+              <div>Title is required</div>
+            }
+          </div>
+          <div class="form-group" [ngClass]="{ error: submitted && f['description'].invalid }">
+            <div class="form-control">
+              <input type="description" formControlName="description" placeholder="Description" />
+            </div>
+            @if (submitted && f['description'].errors?.['required']) {
+              <div>Description is required</div>
+            }
+          </div>
+          <div class="action">
+            <button [disabled]="loading" class="full-btn gradiant-btn shadow radius border-0">
+              Save
+            </button>
+          </div>
+        </form>
+      </div>
+    </app-modal>
+  }
+</div>

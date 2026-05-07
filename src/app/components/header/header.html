@@ -1,0 +1,62 @@
+<div class="header">
+  <div [ngClass]="{ 'home-page': isLoggedIn }" class="header-nav">
+    <nav [ngClass]="{ 'login-page': !isLoggedIn }" class="NavbarItems">
+      <a routerLink="/" class="logo">
+        <img src="/assets/images/logo.png" class="img-logo" />
+      </a>
+      @if (isLoggedIn) {
+        <div class="Hamburger-Cross-Icons" (click)="handleHambugerClick()">
+          @if (open) {
+            <img src="/assets/images/x-close.svg" alt="close" class="hamburger-icon" />
+          } @else {
+            <img src="/assets/images/menu-04.svg" alt="menu" class="hamburger-icon" />
+          }
+        </div>
+      }
+
+      @if (isLoggedIn) {
+        <ul class="MenuItems" [ngClass]="{ active: open }">
+          <li *ngFor="let menu of menus">
+            <a
+              [routerLink]="menu.path"
+              class="menu-item"
+              [ngClass]="{ active: currentRoute === menu.path }"
+            >
+              <div class="menu-icon">
+                <img [alt]="menu.title" [src]="menu.icon" class="menu-item-icon" />
+              </div>
+              <div class="menu-title">{{ menu.title }}</div>
+            </a>
+          </li>
+
+          <li class="log-out">
+            <a (click)="logoutHandler()" class="menu-item logout-btn">
+              <div class="menu-icon">
+                <img alt="logout" src="assets/images/Icon-logout.svg" class="menu-item-icon" />
+              </div>
+              <div class="menu-title">Log Out</div>
+            </a>
+          </li>
+        </ul>
+      } @else {
+        <ul class="login-list">
+          <li>
+            <a routerLink="/login" class="login-link"> Log In </a>
+          </li>
+          <li>
+            <a routerLink="/signup" class="gradiant-btn shadow radius border-0 signup-link">
+              Sign Up
+            </a>
+          </li>
+        </ul>
+      }
+      @if (currentRoute === '/login') {
+        <ul class="signup-list">
+          <li>
+            <a routerLink="/signup" class="border-0 signup-link"> Sign Up </a>
+          </li>
+        </ul>
+      }
+    </nav>
+  </div>
+</div>
